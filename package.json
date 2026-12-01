@@ -5,10 +5,40 @@
   "type": "module",
   "main": "./src/index.js",
   "types": "./src/index.d.ts",
-  "exports": { ".": { "types": "./src/index.d.ts", "import": "./src/index.js" } },
-  "files": ["src"],
-  "scripts": { "test": "node --test" },
-  "keywords": ["arabic", "rtl", "normalize", "tashkeel", "diacritics", "slugify", "transliteration", "number-to-words"],
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "arabic",
+    "rtl",
+    "normalize",
+    "tashkeel",
+    "diacritics",
+    "slugify",
+    "transliteration",
+    "number-to-words"
+  ],
   "license": "MIT",
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Mahmoud Alharazin (https://alharazin.com)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mralharazin95/arabic-toolkit.git"
+  },
+  "homepage": "https://github.com/mralharazin95/arabic-toolkit#readme",
+  "bugs": "https://github.com/mralharazin95/arabic-toolkit/issues",
+  "publishConfig": {
+    "access": "public"
+  }
 }

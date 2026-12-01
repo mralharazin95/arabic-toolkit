@@ -1,6 +1,6 @@
 {
   "name": "arabic-toolkit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency helpers for Arabic text: normalize, strip diacritics, digits, slugs, transliteration, number to words.",
   "type": "module",
   "main": "./src/index.js",
@@ -12,7 +12,8 @@
     }
   },
   "files": [
-    "src"
+    "src",
+    "README.ar.md"
   ],
   "scripts": {
     "test": "node --test"

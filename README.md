@@ -1,5 +1,7 @@
 # arabic-toolkit
 
+[العربية](README.ar.md)
+
 Zero-dependency helpers for Arabic text in JavaScript and TypeScript. Works in Node 18+ and modern browsers.
 
 ```js
@@ -28,6 +30,22 @@ numberToWords(1234);                // "ألف ومائتان وأربعة وث�
 | `arabicRatio(text)` | share of letters that are Arabic |
 
 `transliterate` does not guess short vowels. `numberToWords` is masculine and nominative.
+
+## Examples
+
+Runnable examples are in [examples](examples): `node examples/basic.js`, `node examples/search.js`, `node examples/slugs-and-numbers.js`.
+
+Arabic-friendly search that ignores diacritics and alef forms:
+
+```js
+import { normalize } from "arabic-toolkit";
+
+const names = ["أحمد إبراهيم", "مُحَمَّد علي"];
+const find = (q) => names.filter((n) => normalize(n).includes(normalize(q)));
+
+find("احمد");   // ["أحمد إبراهيم"]
+find("محمد");   // ["مُحَمَّد علي"]
+```
 
 ## Install
 

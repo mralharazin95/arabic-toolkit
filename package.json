@@ -1,1 +1,14 @@
-
+{
+  "name": "arabic-toolkit",
+  "version": "0.1.0",
+  "description": "Zero-dependency helpers for Arabic text: normalize, strip diacritics, digits, slugs, transliteration, number to words.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": { ".": { "types": "./src/index.d.ts", "import": "./src/index.js" } },
+  "files": ["src"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["arabic", "rtl", "normalize", "tashkeel", "diacritics", "slugify", "transliteration", "number-to-words"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
